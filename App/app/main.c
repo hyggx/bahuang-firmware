@@ -941,7 +941,7 @@ static void MAIN_Key_STAR(bool bKeyPressed, bool bKeyHeld)
 
 static void MAIN_Key_UP_DOWN(bool bKeyPressed, bool bKeyHeld, int8_t Direction)
 {
-    if (!gEeprom.SET_NAV) {
+    if (gEeprom.SET_NAV) {
         Direction = -Direction;
     }
 

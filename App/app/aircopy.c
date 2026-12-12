@@ -376,7 +376,7 @@ static void AIRCOPY_Key_MENU()
 
 static void AIRCOPY_Key_UP_DOWN(int8_t Direction)
 {
-    if (!gEeprom.SET_NAV) {
+    if (gEeprom.SET_NAV) {
         Direction = -Direction;
     }
 

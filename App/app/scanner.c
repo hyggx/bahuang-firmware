@@ -254,7 +254,7 @@ static void SCANNER_Key_UP_DOWN(bool bKeyPressed, bool bKeyHeld, int8_t Directio
         gBeepToPlay    = BEEP_1KHZ_60MS_OPTIONAL;
     }
 
-    if (!gEeprom.SET_NAV) {
+    if (gEeprom.SET_NAV) {
         Direction = -Direction;
     }
 

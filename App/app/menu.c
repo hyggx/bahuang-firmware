@@ -2229,7 +2229,7 @@ static void MENU_Key_UP_DOWN(bool bKeyPressed, bool bKeyHeld, int8_t Direction)
         gBeepToPlay = BEEP_1KHZ_60MS_OPTIONAL;
     }
 
-    if (!gEeprom.SET_NAV && gIsInSubMenu) {
+    if (gEeprom.SET_NAV && gIsInSubMenu) {
         Direction = -Direction;
     }
 
