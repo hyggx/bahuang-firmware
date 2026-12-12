@@ -10,7 +10,7 @@
   <tr>
     <td align="center"><img src="images/main-dual-vfo.png" width="270"><br>双 VFO 主界面（中文信道名）</td>
     <td align="center"><img src="images/main-rx-s-meter.png" width="270"><br>接收中：计时、音频方案与 S 表</td>
-    <td align="center"><img src="images/04-main-tx.jpg" width="270"><br>发射中</td>
+    <td align="center"><img src="images/sysinfo.png" width="270"><br>系统信息</td>
   </tr>
   <tr>
     <td align="center"><img src="images/spectrum.png" width="270"><br>频谱分析仪（F + 5）</td>
@@ -31,11 +31,6 @@
     <td align="center"><img src="images/menu-memory.png" width="270"><br>存储信道</td>
     <td align="center"><img src="images/menu-edit-name.png" width="270"><br>编辑信道名称</td>
     <td align="center"><img src="images/menu-channel-display.png" width="270"><br>信道显示</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="images/09-ime-pinyin.jpg" width="270"><br>拼音输入法编辑信道名</td>
-    <td align="center"><img src="images/sysinfo.png" width="270"><br>系统信息</td>
-    <td align="center"><img src="images/12-welcome.jpg" width="270"><br>开机画面</td>
   </tr>
 </table>
 
